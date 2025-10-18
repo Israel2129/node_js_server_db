@@ -1,0 +1,70 @@
+{
+  "porfesores": [
+    {
+      "id": "eaaf",
+      "nombre": "Magali ",
+      "apellido": "Soledad",
+      "materias": [
+        {
+          "nombre": "React"
+        },
+        {
+          "nombre": "Finanzas"
+        },
+        {
+          "nombre": "Ingles"
+        }
+      ]
+    },
+    {
+      "nombre": "Israel ",
+      "apellido": "Basurto",
+      "materias": [
+        {
+          "nombre": "React"
+        },
+        {
+          "nombre": "TypesScript"
+        },
+        {
+          "nombre": "Ingles"
+        },
+        {
+          "nombre": "Mongo.DB"
+        }
+      ],
+      "id": "f9f3"
+    }
+  ],
+  "alumnos": [
+    {
+      "nombre": "Magali",
+      "apellido": "Soledad",
+      "promedio": 10,
+      "id": "2914"
+    },
+    {
+      "nombre": "Luis",
+      "apellido": "Gomez",
+      "promedio": "8",
+      "id": "d4c3"
+    }
+  ],
+  "cursos": [
+    {
+      "nombre": "CSS",
+      "duración": 7,
+      "id": "2f3d"
+    },
+    {
+      "nombre": "Type,Script",
+      "duración": 6,
+      "id": "72ee"
+    },
+    {
+      "nombre": "Tailwind",
+      "duración": 5,
+      "id": "977e"
+    }
+  ]
+}
